@@ -4,6 +4,8 @@ A front-end student prototype for the Nabbihni product expiry tracking concept.
 
 ## Run locally
 
+[Download the runnable prototype ZIP](Nabbihni_Prototype.zip). Extract it and open the `Nabbihni_Prototype` folder.
+
 Open `index.html` in a modern browser. No installation or build step is required.
 
 ## Prototype features
