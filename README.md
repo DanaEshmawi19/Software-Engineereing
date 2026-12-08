@@ -1,23 +1,28 @@
 # Nabbihni | Product Expiry Tracker
 
-Effat University - CS3151 Software Engineering - Section 1
+Nabbihni is a bilingual Arabic and English student prototype for keeping track of expiry dates. It combines an inventory, an add-product form, and a reminder view.
 
-Team: Dana Eshmawi, Zainab Tantawi, Wajd Almadani
-Instructor: Dr. Passent Elkafrawy
+**CS3151 Software Engineering · Effat University · Section 1**  
+Instructor: Dr. Passent Elkafrawy  
+Final project team: Dana Eshmawi and Zainab Tantawi. Earlier lab files retain their original credits.
 
-## Reading order
+## Run the prototype
 
-1. Labs/01_Market_Study: Market study and business model canvas.
-2. Labs/02_Personas: Lab 2 persona document.
-3. Labs/03_User_Stories_Requirements: Earlier Lab 3 user stories and requirements.
-4. Labs/04_Use_Cases_UML: Use cases and UML follow-up lab.
+1. [Download the prototype ZIP](https://raw.githubusercontent.com/DanaEshmawi19/Software-Engineereing/main/prototype/Nabbihni_Prototype.zip) and unzip it.
+2. Open `index.html` in a browser. For the camera and test notification, follow the [local setup instructions](prototype/README.md).
 
-Folder numbers show reading order. The UML assignment itself is also titled Lab 3; folder 04 distinguishes it from the earlier user-story lab.
+Camera scanning depends on browser support and permission. The prototype can show a browser test alert; it does not schedule push notifications after the app closes.
 
-## Supporting documents
+## Project documents
 
-Supporting_Documents contains the feasibility study.
+| Folder | Contents |
+| --- | --- |
+| [01 · Market study](Labs/01_Market_Study) | Market research and Business Model Canvas |
+| [02 · Personas](Labs/02_Personas) | Target-user personas |
+| [03 · User stories and requirements](Labs/03_User_Stories_Requirements) | Earlier requirements work |
+| [04 · Use cases and UML](Labs/04_Use_Cases_UML) | Modeling and UML lab |
+| [Supporting documents](Supporting_Documents) | Feasibility study |
 
-## Submission status
+The folders follow the project reading order, which differs from some of the original lab numbering.
 
-Uploaded work is preserved. The earlier user-story lab contains some unfinished Movie Shop exercise fields. The UML report has proposed modeling assumptions and a peer-review sheet requiring another team's review before final submission.
+[View my portfolio](https://danaeshmawi19.github.io/dana.eshmawi-portfolio/)
